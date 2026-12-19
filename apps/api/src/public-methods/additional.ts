@@ -37,6 +37,11 @@ import { isriRuInstrument, isriRuScoring } from "../data/isriRu.js";
 import { methodology as careerMotivation } from "../data/methodologies/method-0543.js";
 
 const publicIpipFacets = {
+  test_15_e1: { key: "E1", label: "Дружелюбие" },
+  test_15_e2: { key: "E2", label: "Общительность" },
+  test_15_a3: { key: "A3", label: "Альтруизм" },
+  test_15_a6: { key: "A6", label: "Сочувствие" },
+  test_15_c6: { key: "C6", label: "Обдуманность решений" },
   test_15_e3: { key: "E3", label: "Ассертивность" },
   test_15_o1: { key: "O1", label: "Воображение" },
   test_15_a1: { key: "A1", label: "Доверие к людям" },

@@ -33,8 +33,8 @@ describe("additional public versions", () => {
     expect(publicResult.scales[0].cardExplanation).toBeTruthy();
   });
   it("registers distinct nonwithdrawn instruments with immutable snapshots and complete articles", () => {
-    expect(additions).toHaveLength(28);
-    expect(new Set(additions.map(m => m.code)).size).toBe(28);
+    expect(additions).toHaveLength(33);
+    expect(new Set(additions.map(m => m.code)).size).toBe(33);
     for (const m of additions) {
       expect(withdrawnMethodologyCodes).not.toContain(m.code);
       expect(m.sections.length).toBeGreaterThanOrEqual(5);
